@@ -9,30 +9,48 @@ const GROUPS = [
   {
     number: "02",
     title: "FRONTEND",
-    items: ["React · React Native", "Vite · Tailwind CSS", "Responsive UI design"],
+    items: ["React.js · React Native", "Vite · Tailwind CSS", "Responsive UI design"],
   },
   {
     number: "03",
-    title: "BACKEND & DATA",
+    title: "BACKEND & DATABASES",
     items: [
       "Spring Boot · Spring Security",
       "Spring Cloud Gateway · REST APIs",
       "JWT authentication · API design · FastAPI",
       "PostgreSQL · MongoDB · MySQL",
       "Database design · query optimization",
-      "NumPy · Pandas · Matplotlib · Seaborn",
-      "scikit-learn · XGBoost · SHAP · PyTorch",
     ],
   },
   {
     number: "04",
-    title: "TOOLS & DEPLOYMENT",
+    title: "ML & DATA",
     items: [
-      "Docker · AWS CDK · ECS · ECR",
+      "NumPy · Pandas",
+      "Matplotlib · Seaborn",
+      "Scikit-learn · XGBoost",
+      "SHAP · PyTorch",
+    ],
+  },
+  {
+    number: "05",
+    title: "CLOUD & TOOLS",
+    items: [
+      "Docker · AWS (CDK, ECS, ECR)",
       "GitHub Actions · Vercel · Appwrite",
       "Git · GitHub · Postman",
       "IntelliJ IDEA · VS Code",
       "Tableau · GeoPandas · Plotly",
+    ],
+  },
+  {
+    number: "06",
+    title: "CORE CS",
+    items: [
+      "Data Structures and Algorithms",
+      "OOPS · DBMS",
+      "Operating Systems",
+      "Computer Networks",
     ],
   },
 ];

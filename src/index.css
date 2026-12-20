@@ -985,6 +985,16 @@ summary:focus-visible {
   color: var(--accent);
 }
 
+.credential-row-static:hover {
+  padding-right: 0;
+  padding-left: 0;
+  color: inherit;
+}
+
+.credential-row-static:hover .credential-name strong {
+  color: var(--text);
+}
+
 .credential-number {
   color: var(--muted);
   font-family: var(--mono);
@@ -1789,6 +1799,11 @@ summary:focus-visible {
 
   .credential-open span {
     font-size: 17px;
+  }
+
+  .credential-open.credential-tag {
+    font-size: 8px;
+    letter-spacing: 0.07em;
   }
 
   .resume-topline {

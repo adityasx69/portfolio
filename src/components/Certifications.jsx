@@ -35,15 +35,28 @@ export default function Certifications() {
             </a>
           </Reveal>
         ))}
-        <a className="credential-row achievement-row" href="https://leetcode.com/u/adityassx/" target="_blank" rel="noreferrer">
-          <span className="credential-number">12</span>
-          <span className="credential-name">
-            <strong>240+ LeetCode problems solved</strong>
-            <span>Java-based data structures and algorithms solutions</span>
-          </span>
-          <span className="credential-date">ACHIEVEMENT</span>
-          <span className="credential-open">PROFILE <span aria-hidden="true">↗</span></span>
-        </a>
+        <Reveal delay={0.21}>
+          <div className="credential-row credential-row-static">
+            <span className="credential-number">{String(CERTS.length + 1).padStart(2, "0")}</span>
+            <span className="credential-name">
+              <strong>Dean’s List Awardee</strong>
+              <span>Achieved a 9.19 GPA in Semester V</span>
+            </span>
+            <span className="credential-date">SEMESTER V</span>
+            <span className="credential-open credential-tag">ACHIEVEMENT</span>
+          </div>
+        </Reveal>
+        <Reveal delay={0.21}>
+          <a className="credential-row achievement-row" href="https://leetcode.com/u/adityassx/" target="_blank" rel="noreferrer">
+            <span className="credential-number">{String(CERTS.length + 2).padStart(2, "0")}</span>
+            <span className="credential-name">
+              <strong>240+ LeetCode problems solved</strong>
+              <span>Java-based data structures and algorithms solutions</span>
+            </span>
+            <span className="credential-date">ACHIEVEMENT</span>
+            <span className="credential-open">PROFILE <span aria-hidden="true">↗</span></span>
+          </a>
+        </Reveal>
       </div>
 
       <Reveal delay={0.12}>

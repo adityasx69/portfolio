@@ -34,7 +34,7 @@ function Lightbox({ cert, onClose }) {
             target="_blank"
             rel="noreferrer"
             onClick={(e) => e.stopPropagation()}
-            className="wipe-link text-acid"
+            className="underline-offset-4 hover:underline text-acid"
           >
             open original ↗
           </a>
@@ -54,7 +54,7 @@ function Lightbox({ cert, onClose }) {
         src={cert.image}
         alt={cert.name}
         onClick={(e) => e.stopPropagation()}
-        className="max-h-[78vh] w-auto max-w-full border border-line shadow-[0_0_80px_rgba(208,242,36,0.07)]"
+        className="max-h-[78vh] w-auto max-w-full border border-line shadow-[0_0_80px_rgba(134,213,222,0.12)]"
       />
       {cert.credId && (
         <p className="mt-4 max-w-full truncate font-mono text-[10px] uppercase tracking-widest text-fog/70">
@@ -85,7 +85,7 @@ export default function CertGallery() {
           </a>
           <a
             href="/"
-            className="wipe-link font-mono text-[13px] text-fog transition-colors hover:text-bone"
+            className="font-mono text-[13px] text-fog underline-offset-4 transition-colors hover:text-bone hover:underline"
           >
             ← back to portfolio
           </a>
@@ -159,7 +159,7 @@ export default function CertGallery() {
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-6 font-mono text-[11px] text-fog/70 md:px-8">
           <span>© {new Date().getFullYear()} aditya saraswat</span>
-          <a href="/" className="wipe-link hover:text-acid">
+          <a href="/" className="underline-offset-4 hover:text-acid hover:underline">
             adityasaraswat.me
           </a>
         </div>

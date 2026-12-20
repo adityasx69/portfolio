@@ -2,6 +2,7 @@ import Reveal, { SectionLabel } from "./Reveal.jsx";
 
 const FACTS = [
   ["EDUCATION", "B.Tech CSE · Data Science · Manipal University Jaipur"],
+  ["ACADEMICS", "CGPA: 8.03 · Dean’s List Awardee (9.19 GPA, Sem V)"],
   ["FOCUS", "Backend systems · machine learning"],
   ["LOCATION", "Jaipur / Ghaziabad, India"],
 ];

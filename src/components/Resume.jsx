@@ -1,7 +1,7 @@
 import Reveal, { SectionLabel } from "./Reveal.jsx";
 
 const SUMMARY = [
-  ["EDUCATION", "B.Tech CSE · Data Science specialization · Manipal University Jaipur · Expected 2028"],
+  ["EDUCATION", "B.Tech CSE · Data Science · Manipal University Jaipur · CGPA: 8.03 · Expected 2028"],
   ["EXPERIENCE", "Backend development and data analytics internships at CRIS"],
   ["TECHNICAL FOCUS", "Java · Spring Boot · React · Python · FastAPI · PostgreSQL · ML"],
   ["SELECTED WORK", "Finora AI · CredSight · Journal App · CineSearch"],
